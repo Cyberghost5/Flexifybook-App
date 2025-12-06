@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1058408003316",
+    "project_id": "flexifybook",
+    "storage_bucket": "flexifybook.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058408003316:android:bd83d63116d8c9eed110a1",
+        "android_client_info": {
+          "package_name": "com.harkonedesigns.flexifybook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChbNKSQMyDcOAKc6PgEeNJDeWKKqiT5jI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
